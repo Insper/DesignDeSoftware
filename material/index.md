@@ -42,7 +42,7 @@ Boas vindas ao material sobre Design de Software. Aqui você encontrará todo o 
 |     |    | <span class='epf'>23</span> |    | <span class='epp'>25</span> | <span class='p2w'>26</span> | <span class='p2w'>27</span> |    |
 |     |    | <span class='p2w'>30</span> |    |    |    |    |    |
 | Dez |    |    | <span class='p2w'>01</span> | <span class='p2'>02</span> |    |    |    |
-|     |    | <span class='ps'>07</span> | <span class='ps'>08</span> | <span class='ps'>09</span> |    |    |    |
+|     |    | <span class='psw'>07</span> | <span class='ps'>08</span> | <span class='psw'>09</span> |    |    |    |
 
 </div>
 
@@ -66,7 +66,7 @@ Boas vindas ao material sobre Design de Software. Aqui você encontrará todo o 
 
 <span class='p1'>Avaliação Intermediária</span>
 <span class='p2'>Avaliação Final</span>
-<span class='ps'>Avaliação Substitutiva</span>
+<span class='ps'>Avaliação Substitutiva (15h00 às 17h30)</span>
 
 </div>
 
