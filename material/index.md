@@ -66,7 +66,7 @@ Boas vindas ao material sobre Design de Software. Aqui você encontrará todo o 
 
 <span class='p1'>Avaliação Intermediária</span>
 <span class='p2'>Avaliação Final</span>
-<span class='ps'>Avaliação Substitutiva (15h00 às 17h30)</span>
+<span class='ps'>Avaliação Substitutiva</span>
 
 </div>
 
